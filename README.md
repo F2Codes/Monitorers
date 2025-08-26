@@ -19,7 +19,7 @@ Minimal, fast, and built for real developers 🗿🔥
 
 Clone the repository:
 ```bash
-git clone https://github.com/USERNAME/monitorers.git
+git clone https://github.com/F2Codes/Monitorers.git
 cd monitorers
 chmod +x multi-monitor.sh
 ./multi-monitor.sh
